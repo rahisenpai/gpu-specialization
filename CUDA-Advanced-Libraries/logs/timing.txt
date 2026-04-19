@@ -1,0 +1,4 @@
+Signal size: 20000000
+CPU time (ms): 154.068
+GPU time (ms): 6.79312
+Speedup: 22.68x
